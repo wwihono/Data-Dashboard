@@ -4,7 +4,9 @@ Smart dashboard for visualizing FEMA flood zones in Hartford, Connecticut using 
 
 ## AI Disclosure
 
-
+AI was used during the development of this smart dashboard to help design and adjust the dimensions of the analytic components. 
+AI was also used to debug stylistic and technical issues, including Git commands. If needed, I am able 
+to explain all relevant code and stylistic decisions made in this project
 
 ## Dashboard Theme
 
