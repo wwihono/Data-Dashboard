@@ -41,6 +41,7 @@ I used a **choropleth map** because the FEMA flood-zones dataset is a polygon la
 
 1. Open `index.html` in a web browser (internet connection required), or serve the folder with a local static server.
 2. The dashboard loads Hartford FEMA flood-zone polygons from the Hartford GIS ArcGIS REST service and uses Mapbox GL JS for the basemap.
+3. Update private mapbox keys, to display the web map
 
 ## Project Structure
 
@@ -52,12 +53,10 @@ I used a **choropleth map** because the FEMA flood-zones dataset is a polygon la
 ## GitHub Pages URL
 
 Repository URL:
-`https://github.com/[your_github_username]/[your_repository_name]`
+`https://github.com/wwihono/Data-Dashboard`
 
 Web map URL:
-`https://[your_github_username].github.io/[your_repository_name]/`
-
-After publishing, replace the placeholders above with your actual repository and GitHub Pages URLs.
+`https://wwihono.github.io/Data.Dashboard/index.html`
 
 ## Notes
 
