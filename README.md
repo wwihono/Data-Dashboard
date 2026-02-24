@@ -58,7 +58,7 @@ Repository URL:
 `https://github.com/wwihono/Data-Dashboard`
 
 Web map URL:
-`https://wwihono.github.io/Data.Dashboard/index.html`
+`https://wwihono.github.io/Data-Dashboard/index.html`
 
 ## Notes
 
