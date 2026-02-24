@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hartford FEMA Flood Zones Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://api.mapbox.com/mapbox-gl-js/v3.10.0/mapbox-gl.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">GEOG 458 Smart Dashboard</p>
+        <h1>Hartford FEMA Flood Zones</h1>
+        <p class="subtitle">
+          Choropleth dashboard using the Hartford FEMA Flood Zones dataset from Data.gov / Hartford GIS.
+        </p>
+      </div>
+      <div class="legend-card">
+        <h2>Flood Zone Legend</h2>
+        <div class="legend-row"><span class="swatch" style="background:#0f766e"></span><span>100-year floodplain</span></div>
+        <div class="legend-row"><span class="swatch" style="background:#f59e0b"></span><span>500-year floodplain</span></div>
+        <div class="legend-row"><span class="swatch" style="background:#ef4444"></span><span>Floodway</span></div>
+        <div class="legend-row"><span class="swatch" style="background:#8b5cf6"></span><span>Coastal / COBRA / other</span></div>
+        <div class="legend-divider"></div>
+        <div class="legend-row"><span class="swatch" style="background:#94a3b8"></span><span>Other zones</span></div>
+      </div>
+    </header>
+
+    <main class="dashboard-grid">
+      <section class="map-panel card">
+        <div class="panel-head">
+          <h2>Map</h2>
+          <p>Choropleth map of Hartford flood-zone polygons by FEMA flood zone class.</p>
+        </div>
+        <div id="map"></div>
+        <div id="map-status" class="map-status" aria-live="polite">Loading FEMA flood zones...</div>
+      </section>
+
+      <aside class="side-panel">
+        <section class="card stats-panel">
+          <div class="panel-head">
+            <h2>Snapshot</h2>
+            <p>Updated from the loaded dataset.</p>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-box">
+              <span class="label">Polygons</span>
+              <strong id="total-events">--</strong>
+            </div>
+            <div class="stat-box">
+              <span class="label">Zone Classes</span>
+              <strong id="largest-mag">--</strong>
+            </div>
+            <div class="stat-box">
+              <span class="label">Floodway Polygons</span>
+              <strong id="avg-depth">--</strong>
+            </div>
+            <div class="stat-box">
+              <span class="label">COBRA Polygons</span>
+              <strong id="last-event">--</strong>
+            </div>
+          </div>
+        </section>
+
+      </aside>
+
+      <section class="card detail-panel">
+        <div class="panel-head">
+          <h2>Selected Flood Zone</h2>
+          <p>Click a polygon to inspect FEMA zone attributes.</p>
+        </div>
+        <div id="event-detail" class="detail-content">
+          <p class="muted">No flood zone selected yet.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://api.mapbox.com/mapbox-gl-js/v3.10.0/mapbox-gl.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
